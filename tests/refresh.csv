@@ -1,0 +1,10 @@
+dataset,filters,stage,expected_sales,actual_sales,expected_profit,actual_profit,expected_achievement_pct,actual_achievement_pct,result
+Microsoft,All,Open,118726350.26,118726350.26,16893702.26,16893702.26,125.30,125.30,PASS
+Microsoft,All,Refresh 1,118726350.26,118726350.26,16893702.26,16893702.26,125.30,125.30,PASS
+Microsoft,All,Refresh 2,118726350.26,118726350.26,16893702.26,16893702.26,125.30,125.30,PASS
+Demo,2024,Open,300,300,60,60,95.24,95.24,PASS
+Demo,2024,Refresh 1,300,300,60,60,95.24,95.24,PASS
+Demo,2024,Refresh 2,300,300,60,60,95.24,95.24,PASS
+Demo,2024 A,Slicer,120,120,30,30,114.29,114.29,PASS
+Demo,All,Add February 2024,650,650,130,130,95.24,95.24,PASS
+Demo,All,Repeat after addition,650,650,130,130,95.24,95.24,PASS

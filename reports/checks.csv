@@ -1,0 +1,20 @@
+dataset,metric,expected,observed,result
+Microsoft,keys,469,469,PASS
+Microsoft,B10,118726350.26,118726350.26,PASS
+Microsoft,D10,101832648.0,101832648,PASS
+Microsoft,F10,16893702.26,16893702.26,PASS
+Microsoft,H10,7015984.6045,7015984.6045,PASS
+Microsoft,J10,1.2529557,1.2529557,PASS
+Microsoft,J28,34752002.89,34752002.89,PASS
+Microsoft,J29,27736018.2855,27736018.2855,PASS
+Microsoft,Duplicate monthly keys,0,0,PASS
+Microsoft,Actual only,354,354,PASS
+Microsoft,Plan only,0,0,PASS
+Microsoft,Matched,115,115,PASS
+Microsoft,Profit exceptions,0,0,PASS
+Microsoft,Sales exceptions,0,0,PASS
+Microsoft,Sales difference,0,0,PASS
+Microsoft,Profit difference,0,0,PASS
+Demo 2024,Achievement percent,95.24,95.24,PASS
+Demo 2024 A,Achievement percent,114.29,114.29,PASS
+Demo 2023,No plan,Hisoblanmadi,Hisoblanmadi,PASS
