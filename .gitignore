@@ -1,0 +1,8 @@
+.build/
+data/raw/
+excel/business.xlsx
+~$*
+*.local
+.env
+Thumbs.db
+
