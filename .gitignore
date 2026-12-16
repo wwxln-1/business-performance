@@ -6,3 +6,4 @@ excel/business.xlsx
 .env
 Thumbs.db
 
+*.inspect.ndjson
