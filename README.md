@@ -1,5 +1,11 @@
 # Excel Business Performance Dashboard
 
+**[Download the full working Excel dashboard](https://github.com/wwxln-1/business-performance/raw/refs/heads/main/download/Business-Performance.xlsx)**
+
+Open the downloaded workbook in Microsoft Excel for Windows. GitHub's file viewer cannot run Excel slicers. Select a year, country or product to update both charts. With all filters cleared, sales are $118,726,350.26 and plan achievement is 125.30%.
+
+The [standalone workbook](download/Business-Performance.xlsx) includes all 469 monthly records. No separate data file is needed. To update it, edit the table on **Inputs**, then select **Data > Refresh All**. The [embedded query](queries/Embedded.pq) reads that table. Source and Checks validate monthly totals in this edition.
+
 Gulnoza's portfolio project 04 explores monthly sales, gross profit and performance against a training plan. A manager can filter by year, country or product and see the same selection across four PivotTables and two PivotCharts.
 
 ![Sales performance, cost share and product variance](screenshots/dashboard.png)
@@ -8,16 +14,16 @@ Which month missed the target? Compare the November points with the matched amou
 
 **November 2014 fell $2.29 million short.** Velo had the largest gap that month. Across all four comparable months, Montana had the largest shortfall. [Read the management review](reports/summary.md) or [open the A4 dashboard](reports/dashboard.pdf).
 
-## Run the demo
+## Optional two-product test
 
 1. Download or clone the whole project. Keep the excel and data folders together.
 2. Open [the demo](excel/demo.xlsx) in desktop Excel for Windows. Allow the local Power Query connections if prompted and trusted. Select **Data > Refresh All** and wait for completion.
 3. Select 2024 and clear the product filter. Sales should equal $300 and achievement 95.24%. Choose A to see 114.29%. Use the slicer clear buttons to reset.
 4. To test an update, work on a copy. Close the dashboard and append a row to the financials table in data/sample/demo.xlsx for 1 February 2024, Demo, A, sales 50, COGS 30, profit 20, gross sales 50 and discounts 0. Save and close the source. Reopen the dashboard, clear all filters and refresh twice. Sales should stay at $650 and profit at $130. The added month has no matching plan.
 
-## Run with Microsoft data
+## Optional rebuild from the original 700 transactions
 
-The populated local workbook is excel/business.xlsx. Git contains a synthetic version to avoid distributing source records. To reproduce the full dashboard from a fresh clone:
+The download above already contains the complete monthly results. To audit individual transactions with the original Microsoft file, use the external-source version:
 
 1. Follow the [source notes](data/source.md). Save the download as data/raw/FinancialSample.xlsx.
 2. Save a copy of excel/demo.xlsx as excel/business.xlsx. Clear all slicers. In Source cell C5 enter `data\raw\FinancialSample.xlsx`. Check the path in C6. Keep the workbook in the excel folder.
